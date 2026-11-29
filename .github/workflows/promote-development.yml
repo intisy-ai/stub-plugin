@@ -12,7 +12,6 @@ permissions:
 jobs:
   test:
     uses: intisy/workflows/.github/workflows/test.yml@main
-    with:
 
   promote:
     needs: test
