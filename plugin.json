@@ -27,6 +27,10 @@
       "greeting": "hello"
     }
   },
+  "settings": {
+    "logging": {"type": "toggle", "layer": "portable", "label": "Logging"},
+    "greeting": {"type": "text", "layer": "portable", "label": "Greeting"}
+  },
   "repo": {
     "role": "Reference plugin and starting point",
     "category": "plugin",
