@@ -66,7 +66,9 @@ describe("plugin-stub under the host program, over runtime in a temporary home",
   }, RUN_BOUND);
 
   it("refuses a greeting setting that is not a text", async () => {
-    const host = await serving(await home({ greeting: 5 }));
+    const made = await home();
+    made.editSettingsByHand("plugin-stub", { greeting: 5 });
+    const host = await serving(made);
 
     await expect(actionsOf(host).greet()).rejects.toThrow("greeting");
   }, RUN_BOUND);
